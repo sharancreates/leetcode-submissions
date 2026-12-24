@@ -399,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/sharancreates/leetcode-submissions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/sharancreates/leetcode-submissions/tree/master/0067-add-binary) |
+| [0319-bulb-switcher](https://github.com/sharancreates/leetcode-submissions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sharancreates/leetcode-submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/sharancreates/leetcode-submissions/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/sharancreates/leetcode-submissions/tree/master/0836-rectangle-overlap) |
@@ -722,4 +723,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/sharancreates/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sharancreates/leetcode-submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
