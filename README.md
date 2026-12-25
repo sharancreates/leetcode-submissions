@@ -289,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sharancreates/leetcode-submissions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/sharancreates/leetcode-submissions/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/sharancreates/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sharancreates/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sharancreates/leetcode-submissions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/sharancreates/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sharancreates/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sharancreates/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/sharancreates/leetcode-submissions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sharancreates/leetcode-submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/sharancreates/leetcode-submissions/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/sharancreates/leetcode-submissions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/sharancreates/leetcode-submissions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/sharancreates/leetcode-submissions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/sharancreates/leetcode-submissions/tree/master/1140-stone-game-ii) |
@@ -446,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sharancreates/leetcode-submissions/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/sharancreates/leetcode-submissions/tree/master/0190-reverse-bits) |
 | [0645-set-mismatch](https://github.com/sharancreates/leetcode-submissions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/sharancreates/leetcode-submissions/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/sharancreates/leetcode-submissions/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/sharancreates/leetcode-submissions/tree/master/1009-complement-of-base-10-integer) |
 | [1386-cinema-seat-allocation](https://github.com/sharancreates/leetcode-submissions/tree/master/1386-cinema-seat-allocation) |
